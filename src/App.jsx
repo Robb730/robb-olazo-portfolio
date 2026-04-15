@@ -7,6 +7,7 @@ import moneytalks from './images/money.png'
 import projectman from './images/projman.png'
 import kubohub from './images/kubohub.png'
 import brewtiful from './images/brewtiful-u.png'
+import brewtifulcert from './images/brewtiful-cet.png'
 
 const PROFILE_IMAGE = robbpic
 const IMG_BANKING   = null
@@ -63,7 +64,7 @@ const projects = [
 const achievements = [
   { num: '01', title: 'Gold Gear Awards 2025', desc: 'Received the Gold Gear Award for outstanding performance and dedication in my academics at Bulacan State University.', image: goldgear },
   { num: '02', title: 'Cisco Packet Tracer', desc: 'Completed the Cisco Packet Tracer course, demonstrating proficiency in network simulation and design.', image: cisco },
-  { num: '03', title: 'Freelance Developer — Brewtiful POS', desc: 'Delivered Brewtiful — a production-ready POS desktop app — as a freelance project for a real client.', image: null },
+  { num: '03', title: 'Freelance Developer — Brewtiful POS', desc: 'Delivered Brewtiful — a production-ready POS desktop app — as a freelance project for a real client.', image: brewtifulcert },
   { num: '04', title: 'Project Management - JA Philippines', desc: 'Completed the Project Management course by JA Philippines, gaining skills in planning.', image: projectman },
   { num: '05', title: 'Sales Marketing Strategy - JA Philippines', desc: 'Completed the Sales Marketing Strategy course by JA Philippines, learning effective marketing techniques and strategies.', image: sales },
   { num: '06', title: 'Money Talks - JA Philippines', desc: 'Completed the Money Talks course by JA Philippines, learning effective financial management techniques and strategies.', image: moneytalks },
